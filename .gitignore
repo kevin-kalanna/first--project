@@ -1,0 +1,38 @@
+# ====================== VS Code 编辑器配置 ======================
+.vscode/
+# 如果你想保留部分配置，就用 ! 取反，比如：
+# !.vscode/settings.json
+
+# ====================== Python 编译/缓存文件 ======================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# ====================== 虚拟环境 ======================
+venv/
+env/
+ENV/
+.venv
+.env
+
+# ====================== 系统自动生成的文件 ======================
+# Windows
+Thumbs.db
+Desktop.ini
+# macOS
+.DS_Store
+# Linux
+*~
+.fuse_hidden*
+
+# ====================== 日志与临时文件 ======================
+*.log
+*.tmp
+.cache/
