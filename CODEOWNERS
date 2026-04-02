@@ -1,0 +1,11 @@
+# 这是 CODEOWNERS 文件，用来指定仓库文件的主要角色（代码负责人）
+# 格式：文件路径 @GitHub用户名
+
+# 给 pypy.py 指定你自己为负责人
+/pypy.py @kevin-kalanna
+
+# 给 .vscode 文件夹指定你自己为负责人
+/.vscode/ @kevin-kalanna
+
+# 给仓库根目录所有文件指定你自己为全局负责人（可选，推荐加上）
+* @kevin-kalanna
